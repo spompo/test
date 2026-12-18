@@ -1,4 +1,2 @@
 # test
-this is again 
-a
-manyu lines files
+This is test project for git fuctionality
