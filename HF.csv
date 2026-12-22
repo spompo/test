@@ -1,0 +1,4 @@
+facility_id,facility_name,district,beds,status
+HF001,Central Hospital,North,120,Open
+HF002,Riverside Clinic,East,15,Open
+HF003,Hilltop Health Post,West,4,Closed
