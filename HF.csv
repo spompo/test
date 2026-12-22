@@ -1,6 +1,6 @@
 facility_id,facility_name,district,beds,status
 HF001,Central Hospital,North,120,Open
-HF002,Riverside Clinic,East,15,Open
+HF002,Riverside Clinic,East,15,Closed 22Dec2026
 HF003,Hilltop Health Post,West,4,Closed
 BHF004,Lakeside Maternity Unit,South,30,Open
 BHF005,Valley Health Centre,North,10,Open
